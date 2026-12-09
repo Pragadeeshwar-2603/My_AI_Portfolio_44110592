@@ -1,0 +1,101 @@
+email_id,sender,subject,body,has_link,label
+EMAIL001,security@fake-bank.example,Urgent account verification,Your bank account needs verification. Click the link immediately to avoid suspension. http://fake-bank.example/login,Yes,Phishing
+EMAIL002,support@unknown-mail.example,Your account is suspended,Your account has been suspended. Verify your details immediately using this link.,Yes,Phishing
+EMAIL003,winner@prize-example.test,You won a free prize,Congratulations! You have won a prize. Provide your personal information to claim it.,No,Phishing
+EMAIL004,admin@unknown-login.example,Password expired,Your password has expired. Click here to restore access immediately.,Yes,Phishing
+EMAIL005,billing@fake-service.example,Payment failed,Your payment failed. Update your banking information immediately.,Yes,Phishing
+EMAIL006,alert@unknown-security.example,Security alert,We detected unusual activity. Verify your account details now.,No,Phishing
+EMAIL007,hr@unknown-company.example,Salary update required,Submit your bank details immediately to receive your salary update.,No,Phishing
+EMAIL008,delivery@fake-courier.example,Package delivery failed,Your package could not be delivered. Pay the additional fee using this link.,Yes,Phishing
+EMAIL009,verify@unknown-mail.example,Limited time offer,Act now to claim your offer. Enter your personal details through this link.,Yes,Phishing
+EMAIL010,service@fake-account.example,Immediate action required,Your account will be permanently closed unless you verify your information.,No,Phishing
+EMAIL011,teacher@college.example,Tomorrow's class schedule,Please find the updated class schedule for tomorrow. Contact your teacher if you have questions.,No,Legitimate
+EMAIL012,library@college.example,Library book reminder,This is a reminder that your borrowed library book is due next week.,No,Legitimate
+EMAIL013,events@college.example,College event announcement,Our annual college event will take place next Friday. Students are welcome to participate.,No,Legitimate
+EMAIL014,support@company.example,Your support request,We received your support request. Our team will respond within two working days.,No,Legitimate
+EMAIL015,newsletter@service.example,Monthly newsletter,Here is your monthly newsletter containing the latest updates and announcements.,Yes,Legitimate
+EMAIL016,team@project.example,Project meeting,Our project meeting is scheduled for Monday. Please bring your progress report.,No,Legitimate
+EMAIL017,registrar@college.example,Exam timetable published,The examination timetable has been published on the college notice board.,Yes,Legitimate
+EMAIL018,updates@service.example,Service update,We have updated our service features. You can read the details on our official website.,Yes,Legitimate
+EMAIL019,manager@company.example,Weekly team update,Please review the weekly team update attached to this message.,No,Legitimate
+EMAIL020,helpdesk@college.example,Password reset confirmation,Your requested password reset has been completed successfully.,No,Legitimate
+EMAIL021,security@fake-bank.example,Urgent account verification,Your bank account needs verification. Click the link immediately to avoid suspension. http://fake-bank.example/login,Yes,Phishing
+EMAIL022,support@unknown-mail.example,Your account is suspended,Your account has been suspended. Verify your details immediately using this link.,Yes,Phishing
+EMAIL023,winner@prize-example.test,You won a free prize,Congratulations! You have won a prize. Provide your personal information to claim it.,No,Phishing
+EMAIL024,admin@unknown-login.example,Password expired,Your password has expired. Click here to restore access immediately.,Yes,Phishing
+EMAIL025,billing@fake-service.example,Payment failed,Your payment failed. Update your banking information immediately.,Yes,Phishing
+EMAIL026,alert@unknown-security.example,Security alert,We detected unusual activity. Verify your account details now.,No,Phishing
+EMAIL027,hr@unknown-company.example,Salary update required,Submit your bank details immediately to receive your salary update.,No,Phishing
+EMAIL028,delivery@fake-courier.example,Package delivery failed,Your package could not be delivered. Pay the additional fee using this link.,Yes,Phishing
+EMAIL029,verify@unknown-mail.example,Limited time offer,Act now to claim your offer. Enter your personal details through this link.,Yes,Phishing
+EMAIL030,service@fake-account.example,Immediate action required,Your account will be permanently closed unless you verify your information.,No,Phishing
+EMAIL031,teacher@college.example,Tomorrow's class schedule,Please find the updated class schedule for tomorrow. Contact your teacher if you have questions.,No,Legitimate
+EMAIL032,library@college.example,Library book reminder,This is a reminder that your borrowed library book is due next week.,No,Legitimate
+EMAIL033,events@college.example,College event announcement,Our annual college event will take place next Friday. Students are welcome to participate.,No,Legitimate
+EMAIL034,support@company.example,Your support request,We received your support request. Our team will respond within two working days.,No,Legitimate
+EMAIL035,newsletter@service.example,Monthly newsletter,Here is your monthly newsletter containing the latest updates and announcements.,Yes,Legitimate
+EMAIL036,team@project.example,Project meeting,Our project meeting is scheduled for Monday. Please bring your progress report.,No,Legitimate
+EMAIL037,registrar@college.example,Exam timetable published,The examination timetable has been published on the college notice board.,Yes,Legitimate
+EMAIL038,updates@service.example,Service update,We have updated our service features. You can read the details on our official website.,Yes,Legitimate
+EMAIL039,manager@company.example,Weekly team update,Please review the weekly team update attached to this message.,No,Legitimate
+EMAIL040,helpdesk@college.example,Password reset confirmation,Your requested password reset has been completed successfully.,No,Legitimate
+EMAIL041,security@fake-bank.example,Urgent account verification,Your bank account needs verification. Click the link immediately to avoid suspension. http://fake-bank.example/login,Yes,Phishing
+EMAIL042,support@unknown-mail.example,Your account is suspended,Your account has been suspended. Verify your details immediately using this link.,Yes,Phishing
+EMAIL043,winner@prize-example.test,You won a free prize,Congratulations! You have won a prize. Provide your personal information to claim it.,No,Phishing
+EMAIL044,admin@unknown-login.example,Password expired,Your password has expired. Click here to restore access immediately.,Yes,Phishing
+EMAIL045,billing@fake-service.example,Payment failed,Your payment failed. Update your banking information immediately.,Yes,Phishing
+EMAIL046,alert@unknown-security.example,Security alert,We detected unusual activity. Verify your account details now.,No,Phishing
+EMAIL047,hr@unknown-company.example,Salary update required,Submit your bank details immediately to receive your salary update.,No,Phishing
+EMAIL048,delivery@fake-courier.example,Package delivery failed,Your package could not be delivered. Pay the additional fee using this link.,Yes,Phishing
+EMAIL049,verify@unknown-mail.example,Limited time offer,Act now to claim your offer. Enter your personal details through this link.,Yes,Phishing
+EMAIL050,service@fake-account.example,Immediate action required,Your account will be permanently closed unless you verify your information.,No,Phishing
+EMAIL051,teacher@college.example,Tomorrow's class schedule,Please find the updated class schedule for tomorrow. Contact your teacher if you have questions.,No,Legitimate
+EMAIL052,library@college.example,Library book reminder,This is a reminder that your borrowed library book is due next week.,No,Legitimate
+EMAIL053,events@college.example,College event announcement,Our annual college event will take place next Friday. Students are welcome to participate.,No,Legitimate
+EMAIL054,support@company.example,Your support request,We received your support request. Our team will respond within two working days.,No,Legitimate
+EMAIL055,newsletter@service.example,Monthly newsletter,Here is your monthly newsletter containing the latest updates and announcements.,Yes,Legitimate
+EMAIL056,team@project.example,Project meeting,Our project meeting is scheduled for Monday. Please bring your progress report.,No,Legitimate
+EMAIL057,registrar@college.example,Exam timetable published,The examination timetable has been published on the college notice board.,Yes,Legitimate
+EMAIL058,updates@service.example,Service update,We have updated our service features. You can read the details on our official website.,Yes,Legitimate
+EMAIL059,manager@company.example,Weekly team update,Please review the weekly team update attached to this message.,No,Legitimate
+EMAIL060,helpdesk@college.example,Password reset confirmation,Your requested password reset has been completed successfully.,No,Legitimate
+EMAIL061,security@fake-bank.example,Urgent account verification,Your bank account needs verification. Click the link immediately to avoid suspension. http://fake-bank.example/login,Yes,Phishing
+EMAIL062,support@unknown-mail.example,Your account is suspended,Your account has been suspended. Verify your details immediately using this link.,Yes,Phishing
+EMAIL063,winner@prize-example.test,You won a free prize,Congratulations! You have won a prize. Provide your personal information to claim it.,No,Phishing
+EMAIL064,admin@unknown-login.example,Password expired,Your password has expired. Click here to restore access immediately.,Yes,Phishing
+EMAIL065,billing@fake-service.example,Payment failed,Your payment failed. Update your banking information immediately.,Yes,Phishing
+EMAIL066,alert@unknown-security.example,Security alert,We detected unusual activity. Verify your account details now.,No,Phishing
+EMAIL067,hr@unknown-company.example,Salary update required,Submit your bank details immediately to receive your salary update.,No,Phishing
+EMAIL068,delivery@fake-courier.example,Package delivery failed,Your package could not be delivered. Pay the additional fee using this link.,Yes,Phishing
+EMAIL069,verify@unknown-mail.example,Limited time offer,Act now to claim your offer. Enter your personal details through this link.,Yes,Phishing
+EMAIL070,service@fake-account.example,Immediate action required,Your account will be permanently closed unless you verify your information.,No,Phishing
+EMAIL071,teacher@college.example,Tomorrow's class schedule,Please find the updated class schedule for tomorrow. Contact your teacher if you have questions.,No,Legitimate
+EMAIL072,library@college.example,Library book reminder,This is a reminder that your borrowed library book is due next week.,No,Legitimate
+EMAIL073,events@college.example,College event announcement,Our annual college event will take place next Friday. Students are welcome to participate.,No,Legitimate
+EMAIL074,support@company.example,Your support request,We received your support request. Our team will respond within two working days.,No,Legitimate
+EMAIL075,newsletter@service.example,Monthly newsletter,Here is your monthly newsletter containing the latest updates and announcements.,Yes,Legitimate
+EMAIL076,team@project.example,Project meeting,Our project meeting is scheduled for Monday. Please bring your progress report.,No,Legitimate
+EMAIL077,registrar@college.example,Exam timetable published,The examination timetable has been published on the college notice board.,Yes,Legitimate
+EMAIL078,updates@service.example,Service update,We have updated our service features. You can read the details on our official website.,Yes,Legitimate
+EMAIL079,manager@company.example,Weekly team update,Please review the weekly team update attached to this message.,No,Legitimate
+EMAIL080,helpdesk@college.example,Password reset confirmation,Your requested password reset has been completed successfully.,No,Legitimate
+EMAIL081,security@fake-bank.example,Urgent account verification,Your bank account needs verification. Click the link immediately to avoid suspension. http://fake-bank.example/login,Yes,Phishing
+EMAIL082,support@unknown-mail.example,Your account is suspended,Your account has been suspended. Verify your details immediately using this link.,Yes,Phishing
+EMAIL083,winner@prize-example.test,You won a free prize,Congratulations! You have won a prize. Provide your personal information to claim it.,No,Phishing
+EMAIL084,admin@unknown-login.example,Password expired,Your password has expired. Click here to restore access immediately.,Yes,Phishing
+EMAIL085,billing@fake-service.example,Payment failed,Your payment failed. Update your banking information immediately.,Yes,Phishing
+EMAIL086,alert@unknown-security.example,Security alert,We detected unusual activity. Verify your account details now.,No,Phishing
+EMAIL087,hr@unknown-company.example,Salary update required,Submit your bank details immediately to receive your salary update.,No,Phishing
+EMAIL088,delivery@fake-courier.example,Package delivery failed,Your package could not be delivered. Pay the additional fee using this link.,Yes,Phishing
+EMAIL089,verify@unknown-mail.example,Limited time offer,Act now to claim your offer. Enter your personal details through this link.,Yes,Phishing
+EMAIL090,service@fake-account.example,Immediate action required,Your account will be permanently closed unless you verify your information.,No,Phishing
+EMAIL091,teacher@college.example,Tomorrow's class schedule,Please find the updated class schedule for tomorrow. Contact your teacher if you have questions.,No,Legitimate
+EMAIL092,library@college.example,Library book reminder,This is a reminder that your borrowed library book is due next week.,No,Legitimate
+EMAIL093,events@college.example,College event announcement,Our annual college event will take place next Friday. Students are welcome to participate.,No,Legitimate
+EMAIL094,support@company.example,Your support request,We received your support request. Our team will respond within two working days.,No,Legitimate
+EMAIL095,newsletter@service.example,Monthly newsletter,Here is your monthly newsletter containing the latest updates and announcements.,Yes,Legitimate
+EMAIL096,team@project.example,Project meeting,Our project meeting is scheduled for Monday. Please bring your progress report.,No,Legitimate
+EMAIL097,registrar@college.example,Exam timetable published,The examination timetable has been published on the college notice board.,Yes,Legitimate
+EMAIL098,updates@service.example,Service update,We have updated our service features. You can read the details on our official website.,Yes,Legitimate
+EMAIL099,manager@company.example,Weekly team update,Please review the weekly team update attached to this message.,No,Legitimate
+EMAIL100,helpdesk@college.example,Password reset confirmation,Your requested password reset has been completed successfully.,No,Legitimate
