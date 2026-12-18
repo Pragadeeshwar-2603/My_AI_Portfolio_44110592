@@ -1,87 +1,57 @@
-# AI-Assisted Coding Report
+# AI Coding Report
 
-## 1. Introduction
+## 1. Project Title
+AI-Based Phishing Email Detector
 
-I used ChatGPT as an AI coding assistant while developing my AI-Based Phishing Email Detector.
+## 2. AI Tool Used
+ChatGPT
 
-ChatGPT helped me understand Python code, generate and modify code, identify errors, and improve the application.
-
-## 2. Project Details
-
-**Project Name:** AI-Based Phishing Email Detector
-
-**Programming Language:** Python
-
-**Technologies Used:**
+## 3. Programming Language and Technologies
+- Python
 - Streamlit
 - Pandas
 - Groq API
 - CSV Dataset
 - Visual Studio Code
 
-## 3. How I Used AI for Coding
+## 4. How AI Helped Me With Coding
+I used ChatGPT as a coding assistant during the development of my project.
 
-I used ChatGPT to:
-- Generate and modify Python code.
-- Understand the functions used in the application.
-- Implement AI-based email classification.
-- Improve error handling.
-- Understand how to connect the Groq API.
-- Test the application.
+ChatGPT helped me:
+- Create and modify the Python application (`app.py`).
+- Develop the Streamlit user interface.
+- Load and display email datasets using Pandas.
+- Integrate the Groq API for AI-based email classification.
+- Improve error handling and validate AI responses.
+- Understand code and fix configuration problems.
 
-## 4. Problem Identified
+## 5. Problem Encountered and Solution
 
-During development, I encountered an API authentication error.
+**Problem:** During testing, the application displayed a `401 Invalid API Key` error when connecting to the Groq API.
 
-**Error:**
-401 - Invalid API Key
+**Cause:** The API key was invalid or incorrectly configured.
 
-The application could not successfully communicate with the Groq API because the configured API key was invalid.
+**Solution:** I checked and corrected the Groq API key configuration.
 
-## 5. How the Problem Was Fixed
+**Result:** The AI connection worked successfully, and the prompt-injection tests passed with 3 passes, 0 failures and 0 errors.
 
-I used ChatGPT to understand the error and troubleshoot the API configuration.
+*Note: This was an API configuration issue, not a confirmed Python code bug.*
 
-The correction involved:
-1. Checking the API key configuration.
-2. Replacing the invalid API key with a valid Groq API key.
-3. Checking that the application could access the configured key.
-4. Running the application again.
-5. Testing the AI functionality.
+## 6. Testing Results
+- Prompt-injection tests: 3 passed, 0 failed, 0 errors.
+- Model accuracy: 90%.
+- Precision: 83.33%.
+- Recall: 100%.
+- F1-score: 90.91%.
 
-**Result:** The API authentication issue was resolved, and the AI analysis feature successfully produced results.
-
-*Note: This was an API configuration issue rather than a confirmed Python logic bug.*
-
-## 6. Testing and Results
-
-I tested the application using two different emails.
-
-| Test | Expected Result | Actual AI Result |
-|---|---|---|
-| Phishing email | Phishing | Phishing |
-| Legitimate email | Legitimate | Legitimate |
-
-**Test Results:**
-
-- Phishing email confidence: 90%
-- Legitimate email confidence: 95%
-
-The application displayed classification, confidence, explanation, warning signs, and safety tips.
-
-## 7. Learning Outcomes
-
-Through AI-assisted coding, I learned:
-
-- How to develop an application using Python.
-- How to use Streamlit to create a web application.
-- How to connect an AI API.
-- How to identify and troubleshoot errors.
-- How to test an AI-based application.
-- How AI tools can support software development.
+## 7. Learning Outcome
+Through AI-assisted coding, I learned how to:
+- Develop a Python application.
+- Use Streamlit to create a web interface.
+- Work with CSV datasets using Pandas.
+- Connect an application to an AI API.
+- Identify and resolve configuration errors.
+- Test and evaluate an AI-based application.
 
 ## 8. Conclusion
-
-ChatGPT helped me throughout the development of my Phishing Email Detector. I learned how to use AI for coding assistance, debugging, and problem-solving.
-
-This experience improved my programming knowledge and helped me understand the practical applications of Generative AI.
+ChatGPT helped me understand programming concepts and develop my AI-based phishing email detector. I learned how AI tools can support software development while still requiring human testing and verification.
